@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#160b18">
+<title>A little surprise ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 20% 20%,#59203b,transparent 45%),#160b18;color:#fff1f5;font-family:Arial,sans-serif;text-align:center}.card{width:min(100%,390px);padding:38px 25px;border:1px solid #ffffff25;border-radius:25px;background:#ffffff0c;box-shadow:0 20px 70px #0005}.heart{font-size:48px;color:#ff80a8;animation:pulse 1.4s infinite}h1{font:500 34px Georgia,serif;margin:15px 0}p{color:#d7bdc8;line-height:1.6;font-size:14px}input{width:100%;padding:15px;border-radius:30px;border:1px solid #ffffff40;background:#ffffff10;color:white;font-size:16px;text-align:center;outline:none;margin:15px 0}button{width:100%;padding:15px;border:0;border-radius:30px;background:#ff80a8;color:#2a1020;font-weight:bold;font-size:14px;cursor:pointer}#error{color:#ffb1c6;min-height:20px;font-size:12px}@keyframes pulse{50%{transform:scale(1.13)}}
+</style>
+</head>
+<body><main class="card"><div class="heart">♥</div><h1>A surprise is waiting</h1><p>This little page was made especially for you.<br>Enter your secret password to open it. 💗</p><form action="/api/unlock" method="post"><input name="password" type="password" placeholder="Your secret password" required autocomplete="current-password"><button type="submit">Unlock my surprise ♡</button></form><div id="error" role="status"></div></main>
+<script>
+const params=new URLSearchParams(location.search);if(params.get("wrong")==="1")document.getElementById("error").textContent="That password didn't match. Please try again.";
+</script></body></html>
